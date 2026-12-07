@@ -1,0 +1,3 @@
+# Temporary preview copy. Do not index. The live site is https://nickau2020.github.io/logan-plaster/
+User-agent: *
+Disallow: /
